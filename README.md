@@ -1,17 +1,32 @@
-# Ayesha Kidwai — Academic and Literary Website
+# Ayesha Kidwai — academic and literary website
 
-This repository hosts the static website for Ayesha Kidwai.
+Static website for GitHub Pages. The site is built from plain HTML, CSS and assets; no build step is required.
 
-## Publish with GitHub Pages
+## Publish
 
-The repository includes a GitHub Actions workflow at `.github/workflows/pages.yml`.
-In GitHub, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**.
+The included workflow (`.github/workflows/pages.yml`) deploys the repository root to GitHub Pages whenever a commit is pushed to `main`.
 
-The workflow publishes the repository root whenever a commit is pushed to `main`.
+In the GitHub repository, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**. The workflow will then publish the site automatically.
 
-Expected public URL:
-https://ayeshakidwai.github.io/ayesha-kidwai-website/
+## Site sections
 
-## Site files
+- Home
+- About
+- Research
+- Teaching
+- Translations
+- Writing & Public Life
+- Downloads & Resources
+- Archive
 
-Upload the contents of the `ayesha_academic_site/` folder from the supplied website package into the repository root (so that `index.html` is at the root, alongside `assets/`, `posts/`, and the other page files). Do not upload the enclosing folder itself.
+The full academic CV is bundled in `assets/`. Many other linked files remain hosted at Humanities Commons; verify those links before launch. The unpublished “Odds and Ends Blog” draft is excluded.
+
+## Local preview
+
+Open `index.html` in a browser, or run a local static server from this directory:
+
+```bash
+python3 -m http.server 8000
+```
+
+Then visit `http://localhost:8000`.
